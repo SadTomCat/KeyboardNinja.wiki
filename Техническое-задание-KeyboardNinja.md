@@ -30,8 +30,8 @@
 Для начала нужно войти в игру, это можно сделать под своим профилем или создать новый. Затем нужно выбрать режим, про режимы можно прочитать выше. Кроме режимов пользователю доступно просмотр статистики профиля. Также после выполнения определенный задач пользователь может сменить интерфейс меню. 
 ## Внешние данные 
 1.PROFILES.txt - список профилей в формате.      
-*   PROFILE_NAME1 LEVELS_PASSED POINT PLACE_IN_RANKENT  
-*   PROFILE_NAME2 LEVELS_PASSED POINT PLACE_IN_RANKENT
+*   PROFILE_NAME1 LEVELS_PASSED POINT PLACE_IN_RATING 
+*   PROFILE_NAME2 LEVELS_PASSED POINT PLACE_IN_RATING
    
 2.RATING.txt - список топ 10 игроков в соревновательном режиме. Используется во вкладке Rating  
 *   PROFILE_NAME1 POINT  
